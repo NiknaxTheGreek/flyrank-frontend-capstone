@@ -22,20 +22,20 @@ Each branch contains its implementation and evidence. The production branch inte
 
 | Assignment | Contribution |
 | --- | --- |
-| [A1 — Setup](../../tree/fe01-project-setup) | Repository and tooling |
-| [A2 — Specification](../../tree/fe02-spec) · [First pass](../../tree/fe02-vague) | Prompt comparison and validated settings |
-| [A3 — Movie app](../../tree/fe03-movie-app) | Catalogue, details and favorites |
-| [A4 — Deployment](../../tree/fe04-scaffold-deploy) | Routing and responsive scaffold |
-| [A5 — Accessibility](../../tree/fe05-accessibility-playground) | Keyboard and focus patterns |
-| [A6 — Streaming](../../tree/fe06-reel-good-movie-chat) | Conversational interface |
-| [A7 — Tool lifecycle](../../tree/fe07-movie-lookup-tool) | Typed movie lookup |
-| [A8 — Resilience](../../tree/fe08-resilience-checkpoint) | Recovery and empty states |
-| [A9 — Motion](../../tree/fe09-button-lifecycle) | Async button feedback |
-| [A10 — Testing](../../tree/fe10-tests-and-ci) | Regression tests and CI |
-| [A11 — 3D](../../tree/fe11-planet-studio) | Interactive world configurator |
-| [A12 — Audit](../../tree/fe12-performance-accessibility) | Performance and accessibility |
-| [A13 — Shader](../../tree/fe13-fragment-shader) | Interactive GLSL hero |
-| [A14 — Release](../../tree/fe14-production-release) | Integrated production application |
+| [A1 — Setup](https://github.com/NiknaxTheGreek/flyrank-frontend-capstone/tree/fe01-project-setup) | Repository and tooling |
+| [A2 — Specification](https://github.com/NiknaxTheGreek/flyrank-frontend-capstone/tree/fe02-spec) · [First pass](https://github.com/NiknaxTheGreek/flyrank-frontend-capstone/tree/fe02-vague) | Prompt comparison and validated settings |
+| [A3 — Movie app](https://github.com/NiknaxTheGreek/flyrank-frontend-capstone/tree/fe03-movie-app) | Catalogue, details and favorites |
+| [A4 — Deployment](https://github.com/NiknaxTheGreek/flyrank-frontend-capstone/tree/fe04-scaffold-deploy) | Routing and responsive scaffold |
+| [A5 — Accessibility](https://github.com/NiknaxTheGreek/flyrank-frontend-capstone/tree/fe05-accessibility-playground) | Keyboard and focus patterns |
+| [A6 — Streaming](https://github.com/NiknaxTheGreek/flyrank-frontend-capstone/tree/fe06-reel-good-movie-chat) | Conversational interface |
+| [A7 — Tool lifecycle](https://github.com/NiknaxTheGreek/flyrank-frontend-capstone/tree/fe07-movie-lookup-tool) | Typed movie lookup |
+| [A8 — Resilience](https://github.com/NiknaxTheGreek/flyrank-frontend-capstone/tree/fe08-resilience-checkpoint) | Recovery and empty states |
+| [A9 — Motion](https://github.com/NiknaxTheGreek/flyrank-frontend-capstone/tree/fe09-button-lifecycle) | Async button feedback |
+| [A10 — Testing](https://github.com/NiknaxTheGreek/flyrank-frontend-capstone/tree/fe10-tests-and-ci) | Regression tests and CI |
+| [A11 — 3D](https://github.com/NiknaxTheGreek/flyrank-frontend-capstone/tree/fe11-planet-studio) | Interactive world configurator |
+| [A12 — Audit](https://github.com/NiknaxTheGreek/flyrank-frontend-capstone/tree/fe12-performance-accessibility) | Performance and accessibility |
+| [A13 — Shader](https://github.com/NiknaxTheGreek/flyrank-frontend-capstone/tree/fe13-fragment-shader) | Interactive GLSL hero |
+| [A14 — Release](https://github.com/NiknaxTheGreek/flyrank-frontend-capstone/tree/fe14-production-release) | Integrated production application |
 
 ## Architecture
 
@@ -55,9 +55,9 @@ The application keeps provider credentials on the server. Firebase rules isolate
 
 ## Run and review
 
-Use Node.js 24 and npm. Follow the [production setup guide](../../blob/fe14-production-release/README.md) to clone the integrated application and configure its environment.
+Use Node.js 24 and npm. Follow the [production setup guide](https://github.com/NiknaxTheGreek/flyrank-frontend-capstone/blob/fe14-production-release/README.md) to clone the integrated application and configure its environment.
 
-[Release verification](../../blob/fe14-production-release/docs/assignment-14/README.md) records 100 passing component/server tests and 24 passing browser journeys. Real Safari and iPhone Safari were unavailable; desktop and mobile WebKit checks passed.
+[Release verification](https://github.com/NiknaxTheGreek/flyrank-frontend-capstone/blob/fe14-production-release/docs/assignment-14/README.md) records 100 passing component/server tests and 24 passing browser journeys. Real Safari and iPhone Safari were unavailable; desktop and mobile WebKit checks passed.
 
 ## Development workflow
 
