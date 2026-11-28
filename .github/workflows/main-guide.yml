@@ -1,0 +1,35 @@
+name: Main guide verification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verification:
+    name: A10 merge gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Build main guide
+        run: npm run build
+      - name: Verify portfolio documentation
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { readFileSync, existsSync } from 'node:fs';
+          const readme = readFileSync('README.md', 'utf8');
+          assert.match(readme, /Reel Good/);
+          assert.match(readme, /https:\/\/flyrank-frontend-capstone-snowy\.vercel\.app\//);
+          for (const n of Array.from({ length: 14 }, (_, i) => i + 1)) {
+            assert.ok(readme.includes('[A' + n + ' —'), 'Missing assignment ' + n);
+          }
+          assert.ok(existsSync('ChatGPT.md'));
+          assert.ok(!existsSync('CLAUDE.md'));
+          JS
