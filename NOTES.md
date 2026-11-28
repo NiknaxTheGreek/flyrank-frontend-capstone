@@ -2,10 +2,7 @@
 
 ## Implementation and assistance
 
-The custom disclosure, tabs and modal were implemented in React and
-TypeScript without a component library, with ChatGPT-generated code
-and guided explanations. I ran the keyboard checks myself and supplied
-screenshots. This was AI-assisted work, not independently handwritten code.
+I used ChatGPT as a development tool for the custom React and TypeScript components, including code suggestions and explanations. I ran the keyboard checks and captured the screenshots. The implementation did not use a component library.
 
 Custom components are in playground/. The /playground route also displays
 shadcn dialog and tabs for comparison.
@@ -74,7 +71,7 @@ Installing shadcn changed global styles to the light theme. The 25 November audi
 
 ## Screenshot evidence
 
-Original learner captures taken on 12 November 2026, supplied again on 25 November 2026. The images show successive implementation stages; the earlier dark theme and later light theme are intentional historical differences.
+Original screenshots taken on 12 November 2026, supplied again on 25 November 2026. The images show successive implementation stages; the earlier dark theme and later light theme are intentional historical differences.
 
 | Screenshot | What it demonstrates |
 |---|---|
