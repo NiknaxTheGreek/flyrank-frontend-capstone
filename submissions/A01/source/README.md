@@ -72,7 +72,7 @@ The original three setup commits remain in history:
 
 ## AI assistance and review
 
-ChatGPT authored setup files, reviewed the README and applied improvements.
+ChatGPT was used to draft setup files, review the README and refine the documentation.
 On 20 November 2026 the setup documentation was corrected to match Reel Good,
 using the movie-app branch README and package manifest as references.
 [README_REVIEW.md](docs/README_REVIEW.md) records the review.

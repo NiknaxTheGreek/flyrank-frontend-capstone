@@ -18,7 +18,7 @@ This branch contains no runnable application; later assignment branches contain
 the movie app.
 
 ## Evidence status
-[A1 screenshot evidence](evidence/a1-chat-status.svg) shows the learner's ChatGPT
+[A1 screenshot evidence](evidence/a1-chat-status.svg) shows the ChatGPT
 assignment list and A1 marked complete awaiting submission. It documents status,
 not an assistant completing a coding task in the development environment.
 Evaluator acceptance of ChatGPT evidence in place of the requested Claude Code

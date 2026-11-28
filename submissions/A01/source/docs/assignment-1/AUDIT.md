@@ -11,7 +11,7 @@ Submission branch: `fe01-project-setup`
 | Ignore rules / Node version | PASS | .gitignore and .nvmrc |
 | At least three Conventional Commits | PASS | 0842d9d, 7718760, 44275d6 retained in branch history |
 | AI README critique and applied improvement | PASS | docs/README_REVIEW.md and documentation commits |
-| Node, npm, Git, editor | USER-REPORTED | Codespaces opened; versions supplied in conversation; not independently rechecked in learner environment |
+| Node, npm, Git, editor | USER-REPORTED | Codespaces opened; versions supplied in conversation; not independently rechecked in the development environment |
 | Screenshot of assistant completing a task | GAP | Stored a1-chat-status.svg records status, not task execution |
 | Claude Code / Cursor or accepted substitute | UNCONFIRMED | ChatGPT selected; evaluator approval not evidenced |
 | Public branch and packaged documents | PASS | Branch includes setup files, submission notes, review and stored evidence |
@@ -22,7 +22,7 @@ Start with SUBMISSION.md in this directory. GitHub's Download ZIP on this branch
 provides the packaged files; the branch URL is also needed for commit history.
 Do not describe the evidence substitution as approved unless FlyRank confirms it.
 
-Learner status remains complete — awaiting submission. Strict rubric readiness is
+Assignment status remains complete — awaiting submission. Strict rubric readiness is
 conditional on acceptable task-execution screenshot evidence or evaluator acceptance.
 
 ## Scope correction
