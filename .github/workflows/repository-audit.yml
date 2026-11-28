@@ -1,0 +1,54 @@
+name: Repository documentation and history audit
+on:
+  push:
+    branches: [docs-main-product-overview]
+    paths: [.github/workflows/repository-audit.yml]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Audit current documents and known historical credential
+        shell: bash
+        run: |
+          python - <<'PY'
+          import subprocess, re, json
+          def git(*args):
+              return subprocess.check_output(['git', *args]).decode('utf-8', 'replace')
+          refs = [x for x in git('for-each-ref','--format=%(refname)','refs/remotes/origin','refs/tags').splitlines() if not x.endswith('/HEAD')]
+          print('AUDIT_REFS '+str(len(refs)))
+          findings = []
+          credential = re.compile(rb'\b(?:OMDB_API_KEY|VITE_OMDB_API_KEY|apikey|api_key)\s*[=:]\s*["\']?[a-f0-9]{8}\b', re.I)
+          history_cache = {}
+          doc_cache = {}
+          for ref in refs:
+              name = ref.removeprefix('refs/remotes/origin/').removeprefix('refs/tags/')
+              for row in git('ls-tree','-r',ref).splitlines():
+                  meta, path = row.split('\t',1)
+                  sha = meta.split()[2]
+                  if not path.lower().endswith('.md'):
+                      continue
+                  if sha not in doc_cache:
+                      doc_cache[sha] = git('cat-file','blob',sha)
+                  s = doc_cache[sha]
+                  cats = []
+                  if re.search(r'\blearners?\b',s,re.I): cats.append('course-role wording')
+                  if re.search(r'\bChatGPT (?:built|implemented|wrote|created|added|fixed|inspected|authored|generated|completed|performed|ran|assisted)\b|\bChatGPT-generated\b',s,re.I): cats.append('AI attribution wording')
+                  if re.search(r'https://github\.com/NiknaxTheGreek/flyrank-frontend-capstone/tree/'+re.escape(name)+r'(?=[\s)\]>\x22]|$)',s): cats.append('same-branch link')
+                  if cats: findings.append({'ref':name,'path':path,'categories':cats})
+              for commit in git('rev-list',ref).splitlines():
+                  if commit not in history_cache:
+                      p = subprocess.run(['git','show',commit+':docs/assignment-3/README.md'],capture_output=True)
+                      history_cache[commit] = p.returncode == 0 and bool(credential.search(p.stdout))
+                  if history_cache[commit]:
+                      print('KNOWN_CREDENTIAL_REACHABLE '+name)
+                      break
+          print('DOC_FINDINGS '+json.dumps(findings,separators=(',',':')))
+          print('AUDIT_COMPLETE')
+          PY
