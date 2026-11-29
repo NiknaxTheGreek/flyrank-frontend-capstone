@@ -16,6 +16,6 @@ The hero uses all three core uniforms (`u_time`, `u_resolution`, `u_mouse`), plu
 
 Fallback: Reduced motion and unavailable WebGL show a static gradient in the selected palette; the animation loop runs at up to 30 fps with DPR capped at 1.5 and at most 1.6 million pixels, and stops while hidden, offscreen or paused.
 
-Reviewer access: Nicholas explicitly approved the non-expiring reviewer link. On 20 November 2026, Vercel confirmed that this Share link does not expire, and the live hero was opened without signing in to Vercel. Copy the complete reviewer URL, including its `_vercel_share` parameter, into the course submission. Access is scoped to this A13 preview. See [access verification](evidence/reviewer-access.json) and [live access screenshot](evidence/reviewer-access-verified.jpg).
+Reviewer access: The non-expiring reviewer link was approved. On 20 November 2026, Vercel confirmed that this Share link does not expire, and the live hero was opened without signing in to Vercel. Copy the complete reviewer URL, including its `_vercel_share` parameter, into the course submission. Access is scoped to this A13 preview. See [access verification](evidence/reviewer-access.json) and [live access screenshot](evidence/reviewer-access-verified.jpg).
 
 Validation: 64 regression tests, 12 real-browser checks, the production build and TypeScript checks passed. The evidence folder contains committed screenshots and a machine-readable report; it does not depend on workflow artifact retention.
