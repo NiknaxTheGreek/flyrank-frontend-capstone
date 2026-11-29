@@ -56,6 +56,6 @@ The cloud browser exposes no WebGL, which independently exercised the static fal
 ## Deployment and remaining steps
 
 - [Application preview](https://flyrank-frontend-capstone-k78rt6dem-niknaxthegreek.vercel.app/shader-lab): Vercel reports READY. Use the full [reviewer URL](submission.md) for access without Vercel sign-in. This is the exact commit used by the passing CI run above.
-- Nicholas approved the reviewer link. Vercel returned “Shareable URL reused. This link does not expire.” The hero opened without a Vercel account sign-in; [access metadata](evidence/reviewer-access.json) and a [live screenshot](evidence/reviewer-access-verified.jpg) are saved with this pack.
-- Physical-device/browser checks and Nicholas's own mentor rehearsal are not claimed by the automated suite.
+- The reviewer link was approved. Vercel returned “Shareable URL reused. This link does not expire.” The hero opened without a Vercel account sign-in; [access metadata](evidence/reviewer-access.json) and a [live screenshot](evidence/reviewer-access-verified.jpg) are saved with this pack.
+- Physical-device/browser checks and mentor demonstrations are not claimed by the automated suite.
 - Submit the source, walkthrough, fallback one-liner and approved reviewer URL through the course portal.
