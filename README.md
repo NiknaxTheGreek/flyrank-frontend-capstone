@@ -1,6 +1,6 @@
 # Reel Good — Frontend Capstone
 
-Reel Good is a responsive movie discovery application developed across 14 FlyRank frontend assignments. Browse films, receive streaming recommendations and manage personal favorites.
+Reel Good is a responsive movie discovery application where you can browse films, receive streaming recommendations and manage personal favorites. It was developed sequentially in 14 stages, each with its own dedicated branch in this repository.
 
 **[Explore the live application](https://flyrank-frontend-capstone-snowy.vercel.app/)** · **[Movie picker](https://flyrank-frontend-capstone-snowy.vercel.app/pick-a-movie)**
 
