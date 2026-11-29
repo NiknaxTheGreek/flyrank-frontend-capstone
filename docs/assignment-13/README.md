@@ -1,6 +1,6 @@
 # Assignment 13 — Afterlight
 
-A cinematic, interactive fragment-shader hero for Reel Good, created for Nicholas Perikli.
+A cinematic, interactive fragment-shader hero for Reel Good.
 
 - Route: `/shader-lab` (also linked as **Afterlight** in the navigation).
 - Branch: `fe13-fragment-shader`, based on `fe09-button-lifecycle`.
@@ -14,7 +14,7 @@ A cinematic, interactive fragment-shader hero for Reel Good, created for Nichola
 
 The composition borrows the feeling of a cinema before the opening frame: ink-blue space, warm light, large editorial type and a fine viewfinder border. Four curved light ribbons use a violet/copper palette, with Glacier and Ember alternatives. The foreground invites the visitor into the existing movie picker or catalogue. Cursor movement gently displaces the field; touch uses the same pointer events without blocking page scroll. The canvas is decorative, so the page's links, heading and controls remain ordinary accessible HTML.
 
-This shader was authored with ChatGPT assistance for this assignment. No session playground or external shader was copied. The formulas use standard sine waves, exponential falloff and a deterministic hash. AI assistance also covered the React integration, GPU lifecycle, styling, documentation and verification. Reading the walkthrough is preparation; Nicholas should practise explaining and changing the code before claiming independent shader fluency.
+This shader was authored with ChatGPT assistance for this assignment. No session playground or external shader was copied. The formulas use standard sine waves, exponential falloff and a deterministic hash. AI assistance also covered the React integration, GPU lifecycle, styling, documentation and verification. The walkthrough explains the shader implementation and its modification points.
 
 ## Fallback one-liner
 
@@ -71,6 +71,6 @@ Use the existing repository commands: `npm ci`, `npm run dev`, then open `/shade
 
 ## Verification
 
-See [verification.md](verification.md) and [evidence](evidence/) for measured checks and captures. The GPU checks use Chromium with software WebGL in CI; they validate behaviour, not physical-device frame rates. Physical-device testing and Nicholas's own mentor rehearsal must be recorded separately from automated browser checks.
+See [verification.md](verification.md) and [evidence](evidence/) for measured checks and captures. The GPU checks use Chromium with software WebGL in CI; they validate behaviour, not physical-device frame rates. Physical-device testing and mentor demonstrations are recorded separately from automated browser checks.
 
 The dedicated [A13 workflow](https://github.com/NiknaxTheGreek/flyrank-frontend-capstone/blob/fe13-fragment-shader/.github/workflows/a13-shader.yml) runs the regression suite, production build and [browser verification script](../../scripts/verify-a13.mjs). Browser tooling is installed outside the project so it does not change the locked application dependencies. CI emits screenshot bytes in its logs because the account's Actions artifact quota is full; the reviewed captures are also committed under `docs/assignment-13/evidence/`. That committed copy is the submission evidence, rather than an expiring workflow artifact.
